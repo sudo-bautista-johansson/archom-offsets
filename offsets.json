@@ -1,0 +1,34 @@
+{
+  "identity": 8,
+  "resolved": {
+    "getstate": "0x7FF775779290",
+    "luaD_call": "0x7FF775C23D20",
+    "luaD_pcall": "0x7FF775C448B0",
+    "lua_getglobal": "MISS",
+    "lua_tostring": "MISS",
+    "luau_execute": "0x7FF775C58270",
+    "luau_load": "0x7FF77576D860",
+    "pcall": "MISS",
+    "task_defer": "0x7FF77590C500"
+  },
+  "rvas": {
+    "getstate": 33657488,
+    "luaD_call": 38550816,
+    "luaD_pcall": 38684848,
+    "luau_execute": 38765168,
+    "luau_load": 33609824,
+    "pcall": 0,
+    "task_defer": 35308800
+  },
+  "signatures": {
+    "getstate": "",
+    "lua_getglobal": "",
+    "lua_tostring": "",
+    "luau_execute": "",
+    "luau_load": "",
+    "pcall": "",
+    "task_defer": ""
+  },
+  "threadpoolIocpOffset": "",
+  "version": "0.751.0.7511608 (version-dad5a61e875c45b3)"
+}
